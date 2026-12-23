@@ -1,0 +1,21 @@
+name: sandscale
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: devops
+  tags:
+    - devops
+    - sandbox
+    - remote
+about:
+  title: Sandscale
+  description: Run builds, tests and untrusted code for coding agents in isolated cloud sandboxes (microVMs), with workspaces and desktops that keep their disk
+  icon: https://raw.githubusercontent.com/sandscale/plugins/main/assets/icon.png
+remote:
+  transport_type: streamable-http
+  url: https://mcp.sandscale.dev/mcp
+oauth:
+  - provider: sandscale
+    secret: sandscale.personal_access_token
+    env: SANDSCALE_PERSONAL_ACCESS_TOKEN
